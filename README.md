@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Bonjour, je suis Siham Rafai
 
-<!--
-**Rsiham/Rsiham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Formation
 
-Here are some ideas to get you started:
+- Programme 0810 TI – Université TÉLUQ
+- AEC Développement d'applications mobiles
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Technologies
+
+- Java
+- Kotlin
+- Android
+- Spring Boot
+- SQL
+- Python
+- Git
+
+## 🚀 Projets
+
+- Khallik Dima Zen
+- Weather App Android
+- Task Manager Android
+- Movie Recommender Java
+- Budget Tracker
+
+## 🎯 Objectif
+
+Développeuse passionnée par les applications mobiles, le développement backend Java et la science des données.
