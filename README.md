@@ -1,50 +1,116 @@
+<h1 align="center">Hi, I'm Siham Rafai 👋</h1>
 
-# 👋 Bonjour, je suis Siham Rafai
+<h3 align="center">
+Software Developer | Mobile & Web | Data Science
+</h3>
 
-Développeuse d'applications mobiles et web basée à Montréal.
+<p align="center">
+📍 Montréal, Canada 🇨🇦
+</p>
 
-## 🎓 Formation
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-6D28D9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Kotlin-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Python-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SQL-9333EA?style=for-the-badge"/>
+</p>
 
-- Programme 0810 Technologies de l'information – Université TÉLUQ
-- AEC Développement d'applications mobiles
+---
 
-## 💻 Compétences techniques
+## 👩🏻‍💻 About Me
 
-### Langages
-- Java
-- Kotlin
-- Python
-- SQL
-- JavaScript
+Software developer based in Montréal with experience in mobile and web development, functional analysis and application support.
 
-### Développement
-- Android Studio
-- Spring Boot
-- REST API
-- Git / GitHub
+- 🎓 Currently pursuing graduate studies in Information Technology – Data Science at Université TÉLUQ.
+- 📱 Experienced in Android and iOS application development.
+- 📊 Exploring data mining, machine learning and business intelligence.
+- 💡 Interested in building practical applications that improve everyday life.
+- 🌍 French, English and Arabic.
 
-### Bases de données
-- MySQL
-- PostgreSQL
-- Room Database
+---
 
-## 🚀 Projets
+## 🛠️ Technical Skills
 
-### 📱 Khallik Dima Zen
-Application Android de citations positives en Darija.
+### Programming Languages
 
-### 🌤️ Weather App Android
-Application météo utilisant une API REST.
+![Skills](https://skillicons.dev/icons?i=java,kotlin,swift,python,js,matlab)
 
-### ✅ Task Manager Android
-Gestionnaire de tâches avec stockage local.
+### Frameworks & Development
 
-### 🎬 Movie Recommender
-Système de recommandation basé sur Pearson et Slope One.
+![Skills](https://skillicons.dev/icons?i=spring,angular,vue,flutter,androidstudio)
 
-### 💰 Budget Tracker
-Application de suivi des dépenses personnelles.
+### Databases
 
-## 🎯 Objectif professionnel
+![Skills](https://skillicons.dev/icons?i=mysql,postgres,sqlite)
 
-Développeuse Android / Java souhaitant évoluer vers le développement logiciel, la science des données et l'intelligence artificielle.
+### Tools & Technologies
+
+![Skills](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,idea)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| [💜 Khallik Dima Zen](https://github.com/Rsiham/khallik-dima-zen) | Wellness mobile application featuring daily affirmations in Moroccan Arabic. |
+| [🎬 Movie Recommender](https://github.com/Rsiham/movie-recommender-java) | Java recommendation system using Pearson correlation and Slope One algorithms. |
+| [📊 Data Analysis Dashboard](https://github.com/Rsiham/data-analysis-dashboard) | Interactive dashboard for data analysis and visualization. |
+| [📱 Task Manager](https://github.com/Rsiham/task-manager-android) | Android task management application with local storage. |
+| [🌤️ Weather App](https://github.com/Rsiham/weather-app-android) | Android weather application integrating a REST API. |
+| [💰 Budget Tracker](https://github.com/Rsiham/budget-tracker-app) | Personal finance and expense tracking application. |
+
+---
+
+## 📊 Data Science & Analytics
+
+Currently developing my skills in:
+
+- Data Mining
+- Predictive Analytics
+- Machine Learning
+- Decision Trees
+- Clustering & Classification
+- Principal Component Analysis (PCA)
+- Business Intelligence & OLAP
+- Data Visualization
+
+**Technologies:** Python, Pandas, MATLAB, SQL, Streamlit, MDX.
+
+---
+
+## 🎓 Education
+
+**Graduate Program in Information Technology – Data Science**
+Université TÉLUQ, Canada | In progress
+
+**AEC – Mobile Application Development**
+Cégep Gérald-Godin, Canada | 2024
+
+**Information Systems and Business Management (MIAGE)**
+Hassan First University, Morocco | 2012
+
+**Software Development**
+OFPPT, Morocco | 2011
+
+---
+
+## 🌿 Beyond Technology
+
+I am passionate about wellness, yoga and community engagement.
+
+As a volunteer with El Amal Association, I organized yoga classes for women, bringing together 500 participants.
+
+---
+
+## 🤝 Let's Connect
+
+📍 Montréal, Québec, Canada
+
+💻 Open to opportunities in software development, mobile applications, functional analysis and data analytics.
+
+---
+
+<p align="center">
+💜 Always learning. Always building.
+</p>
